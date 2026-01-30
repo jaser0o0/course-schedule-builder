@@ -1,0 +1,22 @@
+# Course Schedule Builder
+
+A Java-based course scheduling system with database-backed persistence, capacity constraints, and waitlist management.
+
+## Features
+- Course enrollment with capacity limits
+- Automatic waitlist promotion
+- Persistent storage using an embedded database
+- Object-oriented backend design
+
+## Tech Stack
+- Java
+- Apache Ant (`build.xml`)
+- Embedded Java database
+
+## Project Structure
+- `src/` – application source code  
+- `test/` – test cases  
+- `db/` – database configuration  
+
+## Notes
+This project focuses on backend logic, persistence, and system design rather than UI.
